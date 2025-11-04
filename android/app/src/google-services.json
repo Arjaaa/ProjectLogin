@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "773008838827",
+    "project_id": "latihanfirebase-d5843",
+    "storage_bucket": "latihanfirebase-d5843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773008838827:android:102775025fda05a87ae7ee",
+        "android_client_info": {
+          "package_name": "com.example.latihan2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "773008838827-pbsrp2mnsu1fe3alpub0g9h77ujf6roh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.latihan2",
+            "certificate_hash": "b489fd6ea888ca5d021969c421d70f8d1e0154b7"
+          }
+        },
+        {
+          "client_id": "773008838827-tjlg4ni15t00d2v6j8sj4fr0gjp0otah.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBNVuLGBHJ6NThY4nhiu0-BM7mG5hxun50"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "773008838827-tjlg4ni15t00d2v6j8sj4fr0gjp0otah.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
